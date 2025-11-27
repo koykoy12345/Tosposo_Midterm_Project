@@ -1,0 +1,1 @@
+<img src="{{ asset('images/employee.png') }}" alt="logo"class="rounded">
