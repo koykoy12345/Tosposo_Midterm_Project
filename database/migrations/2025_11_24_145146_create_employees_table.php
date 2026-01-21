@@ -18,6 +18,7 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->string('position');
             $table->decimal('salary', 10, 2);
+            $table->string('photo')->nullable();
 
             // Foreign Key Relationship (nullable and set null on delete as required)
             $table->foreignId('department_id')
